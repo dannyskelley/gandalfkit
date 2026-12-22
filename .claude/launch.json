@@ -1,6 +1,6 @@
 {
   "version": "0.0.1",
   "configurations": [
-    { "name": "gandalf", "runtimeExecutable": "bash", "runtimeArgs": ["-c", "cd \"$HOME/Documents/GitHub/gandalfkit\" && npm start"], "port": 8080 }
+    { "name": "gandalf", "runtimeExecutable": "npx", "runtimeArgs": ["npm-run-all", "--parallel", "watch:sass", "watch:eleventy"], "port": 8080 }
   ]
 }

@@ -12,7 +12,8 @@ a {text-decoration: none;}
 
     // Website colors
     :root {
-        --primary: #e40001;
+        --primary: #0060ff;
+        --primaryActive: #000;
         --primaryLight: #ffd675;
         --secondary: #001f3f;
         --secondaryLight: #001f3f;
@@ -23,7 +24,7 @@ a {text-decoration: none;}
         /* 13px - 16px */
         --topperFontSize: clamp(0.8125rem, 1.6vw, 1rem);
         /* 31px - 49px */
-        --headerFontSize: clamp(1.9375rem, 3.9vw, 3.0625rem);
+        --headerFontSize: clamp(2rem, 4vw, 5.25rem);
         --bodyFontSize: 1.2rem;
 
         /* 60px - 100px top and bottom */
@@ -48,7 +49,7 @@ a {text-decoration: none;}
         margin: 0 0 1rem 0;
         max-width: 43.75rem;
         font-size: var(--headerFontSize);
-        line-height: 1.2em;
+        line-height: .9em;
         font-weight: 900;
         color: var(--headerColor);
         text-align: inherit;
@@ -937,7 +938,7 @@ a {text-decoration: none;}
                 content: "";
                 opacity: 1;
                 display: block;
-                background: var(--primary);
+                background: black;
                 height: 2px;
                 width: 0%;
                 transition: width 0.3s;
