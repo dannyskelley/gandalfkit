@@ -1022,202 +1022,195 @@
 @media only screen and (min-width: 0rem) {
   #footer {
     background: #1c1c1c;
-    padding: 5.25rem 0 1.25rem;
-    font-size: min(4vw, 1.2em);
+    padding: 4.5rem 0 1.5rem;
+    color: #fff;
+  }
+  #footer .container {
+    margin: auto;
+    max-width: 80rem;
+    width: 90%;
   }
   #footer .left-section {
-    margin: auto;
-    margin-bottom: 3.125rem;
+    margin-bottom: 3.5rem;
     text-align: center;
   }
   #footer .left-section .logo {
     display: inline-block;
-    margin: auto;
-    margin-bottom: 1.875em;
-    height: 2em;
-    width: auto;
-    text-align: center;
+    margin-bottom: 1.5rem;
   }
   #footer .left-section .logo img {
     display: block;
-    height: 100%;
+    height: 2.75rem;
     width: auto;
+    filter: grayscale(1) brightness(1000%);
   }
-  #footer .left-section p {
-    opacity: 0.9;
-    margin: auto;
-    width: 100%;
-    font-size: 0.875rem;
-    line-height: 1.9285714286rem;
+  #footer .left-section .footer-title {
+    margin: 0 0 1.75rem;
+    font-size: clamp(1.75rem, 5vw, 2.5rem);
+    font-weight: 300;
+    line-height: 1.15;
     color: #fff;
-    text-align: center;
   }
-  #footer .right-section {
-    margin: auto;
-    max-width: 25.4375rem;
-    width: 96%;
+  #footer .left-section .cs-button-solid {
+    margin: 0;
   }
   #footer .right-section .lists {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
-    margin: auto;
-    max-width: 19.1875rem;
-    width: 96%;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+    text-align: center;
   }
   #footer .right-section .lists ul {
-    margin-top: 0;
+    margin: 0;
     padding: 0;
   }
-  #footer .right-section .lists ul li {
-    opacity: 0.9;
-    margin-bottom: 0.75rem;
+  #footer .right-section .lists li {
     list-style: none;
-    font-size: 1.125rem;
-    color: #fff;
+    margin-bottom: 0.75rem;
+    font-size: 1rem;
+    line-height: 1.4;
+    color: rgba(255, 255, 255, 0.8);
   }
-  #footer .right-section .lists ul li a {
+  #footer .right-section .lists a {
+    font-size: inherit;
+    line-height: inherit;
     text-decoration: none;
-    line-height: 1.1666666667em;
     color: #fff;
     transition: color 0.3s;
+    overflow-wrap: break-word;
   }
-  #footer .right-section .lists ul li a:hover {
+  #footer .right-section .lists a:hover, #footer .right-section .lists a[aria-current=page] {
     color: var(--primary);
   }
-  #footer .right-section .lists ul h2 {
+  #footer .right-section .lists h2 {
     position: relative;
-    margin-bottom: 2.3125rem;
+    margin: 0 0 1.75rem;
+    padding-bottom: 0.75rem;
     text-transform: uppercase;
-    font-size: 1.125rem;
-    line-height: 1.1666666667em;
+    letter-spacing: 0.04em;
+    font-size: 0.9375rem;
+    line-height: 1.2;
     font-weight: bold;
     color: #fff;
   }
-  #footer .right-section .lists ul h2:before {
+  #footer .right-section .lists h2:before {
     position: absolute;
-    bottom: -1rem;
-    left: 0;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
     content: "";
-    opacity: 1;
     display: block;
     background: var(--primary);
-    height: 0.125rem;
-    width: 6.0625rem;
+    height: 2px;
+    width: 3rem;
   }
-  #footer .right-section .lists ul:nth-of-type(3) {
-    margin-top: 3.125rem;
-  }
-  #footer .right-section .lists ul:nth-of-type(3) li {
-    justify-content: flex-start;
-    align-items: center;
-    margin-bottom: 1rem;
-  }
-  #footer .right-section .lists ul:nth-of-type(3) li:last-of-type {
-    margin-bottom: 0;
-  }
-  #footer .right-section .buttons {
-    display: flex;
-    justify-content: center;
-  }
-  #footer .right-section .cs-button-solid {
-    margin: 0;
-    height: 3.3125rem;
-    width: 15.625rem;
-    padding-top: 0.1875rem;
+  #footer .right-section .lists .label {
+    display: block;
+    font-size: 0.875rem;
+    color: rgba(255, 255, 255, 0.6);
   }
   #footer .credit {
-    margin: auto;
-    max-width: 82.5rem;
-    margin-top: 6.25rem;
-    width: 96%;
-    text-align: center;
-    font-size: 0.8rem;
-    font-weight: 100;
-    line-height: 2.25rem;
-    color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.75rem;
+    margin: 3.5rem auto 0;
+    max-width: 80rem;
+    width: 90%;
+    padding-top: 1.5rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    font-size: 0.875rem;
+    color: rgba(255, 255, 255, 0.7);
   }
   #footer .credit a {
+    font-size: inherit;
+    line-height: inherit;
+  }
+  #footer .credit .back2top {
     text-decoration: none;
-    font-size: 1rem;
     color: var(--primary);
   }
-  #footer .credit a:hover {
+  #footer .credit .back2top:hover {
     text-decoration: underline;
   }
-  #footer .credit .copyright {
+  #footer .gandalfpill {
+    display: inline-block;
+    margin-left: 6px;
+    padding: 2px 8px;
+    border: 1px solid transparent;
+    border-radius: 999px;
+    background-color: #fff;
+    vertical-align: middle;
+    transition: all ease 0.2s;
+  }
+  #footer .gandalfpill img {
     display: block;
-    font-size: 1rem;
+  }
+  #footer .gandalfpill:hover {
+    border-color: #fff;
+    background-color: #000;
+    transform: translateY(-3px);
+  }
+  #footer .gandalfpill:hover img {
+    filter: grayscale(1) brightness(1000%);
+  }
+}
+/* Tablet */
+@media only screen and (min-width: 48rem) {
+  #footer .right-section .lists {
+    grid-template-columns: repeat(3, auto);
+    justify-content: space-between;
+    text-align: left;
+  }
+  #footer .right-section .lists h2:before {
+    left: 0;
+    transform: none;
+  }
+  #footer .credit {
+    flex-direction: row;
+    justify-content: space-between;
   }
 }
 /* Small Desktop */
 @media only screen and (min-width: 64rem) {
   #footer {
-    font-size: min(1.2vw, 1em);
+    padding-top: 6rem;
   }
   #footer .container {
-    display: flex;
-    flex-direction: row;
-    flex-wrap: nowrap;
-    justify-content: space-between;
-    margin: auto;
-    max-width: 82.5rem;
-    width: 96%;
-    padding: 0px 0;
+    display: grid;
+    grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+    gap: 3rem;
+    align-items: start;
   }
   #footer .left-section {
     margin: 0;
-    width: 25.5625rem;
     text-align: left;
-  }
-  #footer .left-section .logo {
-    margin-left: 0;
-    height: 3.75rem;
-    text-align: left;
-  }
-  #footer .left-section p {
-    margin-left: 0;
-    text-align: left;
-  }
-  #footer .right-section {
-    margin: 0;
-    max-width: none;
-    width: 45.675rem;
   }
   #footer .right-section .lists {
-    margin: 0;
-    max-width: 48.0625rem;
-    width: 96%;
+    gap: 2.5rem;
   }
-  #footer .right-section .lists ul li a {
+  #footer .right-section .lists li {
+    white-space: nowrap;
+  }
+  #footer .right-section .lists a {
     position: relative;
   }
-  #footer .right-section .lists ul li a:before {
+  #footer .right-section .lists a:before {
     position: absolute;
-    bottom: -0.1875rem;
+    bottom: -3px;
     left: 0;
     content: "";
-    opacity: 1;
     display: block;
     background: var(--primary);
-    height: 0.125rem;
+    height: 2px;
     width: 0%;
     transition: width 0.3s;
   }
-  #footer .right-section .lists ul li a:hover:before {
+  #footer .right-section .lists a:hover:before {
     width: 100%;
   }
-  #footer .right-section .lists ul:nth-of-type(3) {
-    margin-top: 0;
-  }
-  #footer .right-section .lists ul:nth-of-type(3) li:first-of-type {
-    margin-bottom: 0;
-  }
-  #footer .right-section .buttons {
-    justify-content: flex-start;
-  }
-  #footer .credit .copyright {
-    display: inline-block;
+  #footer .credit {
+    margin-top: 5rem;
   }
 }
 .bigArrow {
