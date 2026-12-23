@@ -16,9 +16,7 @@
                     <li><h2>Explore</h2></li>
                     {% set navPages = collections.all | eleventyNavigation %}
                     {% for entry in navPages %}
-                        {% if not entry.hideOnDesktop %}
-                            <li><a href="{{ entry.url }}" {% if entry.url == page.url %}aria-current="page"{% endif %}>{{ entry.key }}</a></li>
-                        {% endif %}
+                        <li class="{% if entry.hideOnMobile %}cs-hide-on-mobile{% endif %} {% if entry.hideOnDesktop %}cs-hide-on-desktop{% endif %}"><a href="{{ entry.url }}" {% if entry.url == page.url %}aria-current="page"{% endif %}>{{ entry.key }}</a></li>
                     {% endfor %}
                 </ul>
                 <ul>
